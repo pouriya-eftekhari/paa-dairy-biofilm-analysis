@@ -1,6 +1,6 @@
 # Peracetic Acid (PAA) Efficacy Against *Pseudomonas aeruginosa* and *Bacillus cereus* Biofilms
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24661103.svg)](https://doi.org/10.5281/zenodo.24661103)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24664000.svg)](https://doi.org/10.5281/zenodo.24664000)
 
 This repository contains the cleaned optical density ($\mathrm{OD}_{570}$) dataset, statistical verification pipeline, and publication-quality Python visualization scripts accompanying the manuscript:
 
