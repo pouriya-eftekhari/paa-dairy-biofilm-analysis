@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this dataset or analysis code in your research, please cite this repository and the accompanying manuscript."
+type: software
+title: "Data and Statistical Visualization Code for Peracetic Acid Efficacy Against Pseudomonas aeruginosa and Bacillus cereus Biofilms"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: MIT
+keywords:
+  - peracetic acid
+  - biofilm
+  - Pseudomonas aeruginosa
+  - Bacillus cereus
+  - dairy sanitation
+  - clean-in-place
+  - crystal violet assay
+authors:
+  - family-names: "Eftekhari"
+    given-names: "Pouriya"
+    affiliation: "Department of Biotechnology, Faculty of Biotechnology, Amol University of Special Modern Technologies, Amol, Iran"
+  - family-names: "Mobarak Qamsari"
+    given-names: "Maryam"
+    affiliation: "Department of Microbial Biotechnology, Faculty of Biotechnology, Amol University of Special Modern Technologies, Amol, Iran"
+  - family-names: "Khatami Moghaddam"
+    given-names: "Esmaeil"
+    affiliation: "Gela Dairy Company, Imamzadeh Abdullah Industrial Park, Amol, Iran"
+  - family-names: "Asgharnezhad"
+    given-names: "Mojtaba"
+    affiliation: "Gela Dairy Company, Imamzadeh Abdullah Industrial Park, Amol, Iran"
+  - family-names: "Nasrolahpour"
+    given-names: "Booteh"
+    affiliation: "Gela Dairy Company, Imamzadeh Abdullah Industrial Park, Amol, Iran"
+preferred-citation:
+  type: article
+  title: "Evaluation of Peracetic Acid Efficacy Against Pseudomonas aeruginosa and Bacillus cereus Biofilms in Laboratory Conditions Relevant to Dairy Sanitation"
+  year: 2026
+  authors:
+    - family-names: "Mobarak Qamsari"
+      given-names: "Maryam"
+    - family-names: "Eftekhari"
+      given-names: "Pouriya"
+    - family-names: "Khatami Moghaddam"
+      given-names: "Esmaeil"
+    - family-names: "Asgharnezhad"
+      given-names: "Mojtaba"
+    - family-names: "Nasrolahpour"
+      given-names: "Booteh"
