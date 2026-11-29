@@ -1,4 +1,4 @@
-# Peracetic Acid (PAA) Efficacy Against *Pseudomonas aeruginosa* and *Bacillus cereus* Biofilms
+[![DOI](https://zenodo.org/badge/github/1476968997.svg)](https://doi.org/10.5281/zenodo.24661102)
 
 <!-- After archiving this release on Zenodo, replace the placeholder below with your real Zenodo DOI badge -->
 <!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
