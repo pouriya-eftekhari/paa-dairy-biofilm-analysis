@@ -1,7 +1,6 @@
-[![DOI](https://zenodo.org/badge/github/1476968997.svg)](https://doi.org/10.5281/zenodo.24661102)
+# Peracetic Acid (PAA) Efficacy Against *Pseudomonas aeruginosa* and *Bacillus cereus* Biofilms
 
-<!-- After archiving this release on Zenodo, replace the placeholder below with your real Zenodo DOI badge -->
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24661103.svg)](https://doi.org/10.5281/zenodo.24661103)
 
 This repository contains the cleaned optical density ($\mathrm{OD}_{570}$) dataset, statistical verification pipeline, and publication-quality Python visualization scripts accompanying the manuscript:
 
@@ -28,7 +27,7 @@ paa-dairy-biofilm-analysis/
 │   └── biofilm_od570_clean.xlsx     # Styled Excel workbook (Raw_Replicates, Controls_and_Blanks, Summary_Stats)
 ├── scripts/
 │   ├── run_all.py                   # Master script: prints ANOVA/t-test report and generates all figures
-│   ├── fig1_biomass_od570.py        # Figure 1: Remaining biomass (OD570) + replicates + Two-way ANOVA
+│   ├── fig1_biomass_od570.py        # Figure 1: Remaining biomass (OD570) + replicates + ANOVA + within-time Tukey brackets
 │   ├── fig2_kinetics_heatmap.py     # Figure 2: Reduction kinetics (mean ± SD) + dose–time heatmaps
 │   └── fig3_interspecies.py         # Figure 3: 200 ppm interspecies t-tests + 9-condition dumbbell plot
 ├── figures/                         # Output directory for 300 DPI PNG and vector PDF figures
@@ -54,9 +53,14 @@ paa-dairy-biofilm-analysis/
    python scripts/fig3_interspecies.py
    ```
 
+## Changelog
+
+- **v1.0.1 (2026-11-30):** Added within-time pairwise Tukey's HSD significance brackets (`*`, `**`, `***`, `ns`) directly above treatment bars in Figure 1 (`scripts/fig1_biomass_od570.py` and `figures/Fig1_Biofilm_Biomass_OD570.*`) and activated Zenodo DOI badge.
+- **v1.0.0 (2026-11-29):** Initial publication release with cleaned OD570 dataset, statistical verification pipeline, and Figures 1–3.
+
 ## Citation
 
-- **To cite the analysis code / repository:** Use the **"Cite this repository"** button on GitHub (powered by `CITATION.cff`, with Pouriya Eftekhari as lead software author), or cite the Zenodo archive DOI once published.
+- **To cite the analysis code / repository:** Use the **"Cite this repository"** button on GitHub (powered by `CITATION.cff`, with Pouriya Eftekhari as lead software author) or cite the Zenodo archive DOI: `10.5281/zenodo.24661103`.
 - **To cite the scientific study:** Please cite the accompanying manuscript (*Mobarak Qamsari, Eftekhari, Khatami Moghaddam, Asgharnezhad, & Nasrolahpour, 2026*).
 
 ## License
